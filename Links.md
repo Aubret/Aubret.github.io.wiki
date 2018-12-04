@@ -4,6 +4,7 @@ Some useful links :
 * Reinforcement learning explanation : [Outsider's tour](http://www.argmin.net/2018/06/25/outsider-rl/)
 * Recent list of classified deep reinforcement learning papers : [Papers list](https://github.com/junhyukoh/deep-reinforcement-learning-papers)
 * Summary of DRL models (not maintained) : [DRL models](https://github.com/5vision/deep-reinforcement-learning-networks)
+* Crowd AI challenges : [CrowdAi](https://www.crowdai.org/challenges)
 * Other links : [Crome project](https://projet.liris.cnrs.fr/crome/wiki/doku.php?id=bibdeeprl)
 * Cheat sheet neural networks : [Summary neural networks](https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-deep-learning-big-data-678c51b4b463)
 * Other chart neural networks : [Second summary neural networks](https://towardsdatascience.com/the-mostly-complete-chart-of-neural-networks-explained-3fb6f2367464)

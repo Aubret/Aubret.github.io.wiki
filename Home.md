@@ -7,4 +7,4 @@ Our goal is to use novel advances in deep reinforcement learning to improve mult
 Name : AUBRET Arthur  
 Co-director : MATIGNON Laetitia  
 Director : HASSAS Salima  
-Email address : arthur.aubret@univ-lyon1.fr  
+Contact : arthur.aubret@univ-lyon1.fr  

@@ -1,6 +1,5 @@
 Some useful links :  
 
-* Configuring GPU : [configure gpu on linux](https://medium.com/@arun_37023/configuring-a-gpu-powered-machine-with-ubuntu-os-for-deep-learning-using-python-76a27ed6ed43?fbclid=IwAR37XhziJ7HYpGhld7U0Jg4KWGqTdQb7MvXuir8P-FikdiDIcJ-_JIwjygE)
 * Reinforcement learning explanation : [Outsider's tour](http://www.argmin.net/2018/06/25/outsider-rl/)
 * Recent list of classified deep reinforcement learning papers : [Papers list](https://github.com/junhyukoh/deep-reinforcement-learning-papers)
 * Summary of DRL models (not maintained) : [DRL models](https://github.com/5vision/deep-reinforcement-learning-networks)
